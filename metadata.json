@@ -1,0 +1,6 @@
+{
+  "name": "MediBridge",
+  "description": "Smart healthcare payment coordination and financial assistance platform prototype built for the Interswitch Discovery Series at LAUTECH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
